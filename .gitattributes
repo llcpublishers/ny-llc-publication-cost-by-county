@@ -1,0 +1,2 @@
+# The CSVs are RFC 4180 files with CRLF line ends, byte-identical to the page downloads: never convert them.
+*.csv -text

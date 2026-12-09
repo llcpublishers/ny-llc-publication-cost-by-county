@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these prices, please cite them as below. The current file and the article that explains it are at https://www.llcpublishers.com/learn/how-much-does-llc-publication-cost-in-new-york-county-by-county-breakdown-2026"
+type: dataset
+title: "New York LLC Publication Cost by County"
+abstract: "LLC Publishers' fixed, all-inclusive price for completing the New York LLC publication requirement (Limited Liability Company Law Section 206) in each of New York's 62 counties, one row per county. The price covers newspaper publication in a daily and a weekly newspaper for six weeks, both notarized affidavits of publication, the Certificate of Publication filing with the New York Department of State, and the $50 state filing fee, which is shown in its own column. Each figure is read from LLC Publishers' price list, the list its checkout uses, and every row carries the month it was read."
+authors:
+  - name: "LLC Publishers"
+    website: "https://www.llcpublishers.com"
+version: "2026.12"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+url: "https://www.llcpublishers.com/learn/how-much-does-llc-publication-cost-in-new-york-county-by-county-breakdown-2026"
+repository-code: "https://github.com/llcpublishers/ny-llc-publication-cost-by-county"
+keywords:
+  - "New York"
+  - "limited liability company"
+  - "LLC publication requirement"
+  - "LLC publication cost"
+  - "New York counties"
+  - "open data"
